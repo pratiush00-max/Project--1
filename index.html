@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Ka Adda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="nav_bar">
+        <span class="navbar">
+            <div id="nameofweb">
+                <img src="logo.png" alt="logo" height="100px" width="100px">
+                <div id="mainname">
+                    <p class="main">EVENT </p>
+                    <p class="main"  id="name2text">ADDA</p>
+                </div>
+            </div>
+            <div class="navbuttons">
+                <div><button  class="btn" id="home_btn">Home</button></div>
+                <div><button class="btn" id="event_btn">Events</button></div>
+                <div id="about-btn">About</div>
+                <div><button class="btn" id="login-register">Login/Register </button> </div>
+                <div><button class="btn" id="admin-login" >Admin Login </button> </div>
+                <div><button class="btn togglebtn" id="toggle-btn" >Toggle Theme </button> </div>
+            </div>
+        </span>
+    </nav>
+    <div class="upcoming-events">
+        <div class="text-upcoming">
+            <h1>Upcoming Events</h1>
+            <p>Don't miss out on the best events</p>
+            <button class="btn2" id="browse_eventBtn">Browse events </button></div>
+        <div><img src="upcoming event image.png" alt="png" height="250px" width="299px"></div>
+    </div>
+    <h1 class="eventh1" id="our-events">Our Events</h1>
+    <div class="ourevents">
+        <div class="events">
+            <div>
+                <img src="Event 1.png" alt="Event1" height="210px" width="300px">
+            </div>
+            <div><h3 class="eventname">Music night</h3></div>
+            <div class="eventdate">
+                <span><img src="calendar black icon.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>25-Dec-2026</p></span>
+            </div>
+            <div class="eventvenue">
+                <span><img src="location icon black.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>Main ground</p></span>
+            </div>
+            <div><button class="btn2 register-btn">Register now</button></div>
+           
+        </div>
+        <div class="events">
+            <div>
+                <img src="event 2.png" alt="Event2" height="210px" width="300px">
+            </div>
+            <div><h3 class="eventname">Tech fest</h3></div>
+            <div class="eventdate">
+                <span><img src="calendar black icon.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>20-Dec-2026</p></span>
+            </div>
+            <div class="eventvenue">
+                <span><img src="location icon black.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>Auditorium</p></span>
+            </div>
+            <div><button class="btn2 register-btn">Register now</button></div>
+           
+        </div>
+        <div class="events">
+            <div>
+                <img src="event 3.png" alt="Event3" height="210px" width="300px">
+            </div>
+            <div><h3 class="eventname">Sports championship</h3></div>
+            <div class="eventdate">
+                <span><img src="calendar black icon.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>22-Dec-2026</p></span>
+            </div>
+            <div class="eventvenue">
+                <span><img src="location icon black.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>Stadium</p></span>
+            </div>
+            <div><button class="btn2 register-btn">Register now</button></div>
+           
+        </div>
+        <div class="events">
+            <div>
+                <img src="event 4.png" alt="Event1" height="210px" width="300px">
+            </div>
+            <div><h3 class="eventname">Dance competition</h3></div>
+            <div class="eventdate">
+                <span><img src="calendar black icon.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>28-Dec-2026</p></span>
+            </div>
+            <div class="eventvenue">
+                <span><img src="location icon black.png" alt="" height="15px" width="15px"></span>
+                <span class="location"><p>Auditorium</p></span>
+            </div>
+            <div><button class="btn2 register-btn" >Register now</button></div>
+           
+        </div>
+    </div> 
+    <div   class="detail"      id="login-section">
+        <h1 class="login admin">Login Section</h1>
+        <form action="get request" class="loginsection">
+        
+        <label for="username">Enter your username</label>
+        <input type="text" id="username" name="username" placeholder="username">
+        
+        </form>
+        <form action="get request" class="loginsection">
+        <label for="password">Password</label>
+        <input type="text" id="password" name="password" placeholder="password">
+        </form>
+        <button class="btn2 submit-btn" type="submit">Submit</button>
+    </div>
+    <div class="detail"  id="Admin-section">
+        <h1 class="login admin">Admin login Section</h1>
+        <form id="Admin-form">
+            <div class="loginsection"> 
+                <label for="username">Enter admin username</label>
+                <input type="text" id="admin-username" name="username" placeholder="username">
+            </div>
+            <div class="loginsection">
+                <label for="password">Password</label>
+                <input type="text" id="admin-password" name="password" placeholder="password">
+            </div> 
+            <button class="btn2 submit-btn" id="admin-submit" type="submit">Submit</button>
+        </form>
+    </div>
+    <div class="detail" id="registeration-form">
+        <h1 class="form">Registeration Form</h1>
+        <form id="reg-form">
+            <div class="loginsection">
+                <label for="name">Name</label>
+                <input type="text" id="name_input" name="name" placeholder="name">
+            </div>
+            <div class="loginsection">
+                <label for="email">Email</label>
+                <input type="text" id="email_input" name="email" placeholder="email">
+            </div>
+            <span class="choose-event">Event:</span>
+            <span><select name="Event" id="select-event">
+            <option value="Music Night">Music Night</option>
+            <option value="Tech Fest">Tech Fest</option>
+            <option value="Sports championship">Sports championship</option>
+            <option value="Dance competition">Dance competition</option>
+            </select></span>
+            <div><button class="btn2 submit-btn" id="registration-submit" type="submit">Submit</button></div>
+         </form>
+    </div>
+    <section id="user_responses">
+        <h2>User responses</h2>
+        <div id="user-messages">
+
+          
+        </div>
+    </section>    
+</div>
+
+<section id="about" class="about-section">
+    <div class="about-container">
+
+        <div class="about-content">
+            <span class="about-tag">ABOUT US</span>
+
+            <h2>Welcome to <span>Event Ka Adda</span></h2>
+
+            <p>
+                Event Ka Adda is your one-stop destination
+                for discovering and exploring exciting events.
+                Whether you love technology, music, sports,
+                or cultural activities, we bring all the
+                amazing experiences together in one place.
+            </p>
+
+            <p>
+                Our platform makes event registration simple
+                and convenient. Browse upcoming events,
+                choose your favourite event, and register
+                easily without any hassle.
+            </p>
+
+            <p>
+                Our mission is to connect people with amazing
+                experiences and make every event memorable.
+                Discover, Register and Participate!
+            </p>
+        </div>
+    </div>
+</section>
+<script src="script.js"></script>
+
+    
+</body>
+</html>
